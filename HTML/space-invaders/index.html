@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Invaders</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>SPACE INVADERS</h1>
+            <div class="game-info">
+                <div class="info-item">
+                    <span class="label">Score:</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Lives:</span>
+                    <span id="lives">3</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Level:</span>
+                    <span id="level">1</span>
+                </div>
+            </div>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+        <div class="game-controls">
+            <p>Controls: Arrow Keys to Move | Spacebar to Shoot | P to Pause</p>
+        </div>
+        <div id="gameOver" class="game-message hidden">
+            <h2>GAME OVER</h2>
+            <p>Final Score: <span id="finalScore">0</span></p>
+            <button id="restartBtn">Play Again</button>
+        </div>
+        <div id="gameWon" class="game-message hidden">
+            <h2>YOU WIN!</h2>
+            <p>Final Score: <span id="winScore">0</span></p>
+            <button id="nextLevelBtn">Next Level</button>
+        </div>
+        <div id="pauseMessage" class="game-message hidden">
+            <h2>PAUSED</h2>
+            <p>Press P to Resume</p>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>

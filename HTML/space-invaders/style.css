@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', monospace;
+    background: linear-gradient(to bottom, #000000, #1a0033);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #00ff00;
+}
+
+.game-container {
+    text-align: center;
+    background: rgba(0, 0, 0, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.3);
+}
+
+.game-header {
+    margin-bottom: 20px;
+}
+
+.game-header h1 {
+    font-size: 2.5em;
+    color: #00ff00;
+    text-shadow: 0 0 10px #00ff00;
+    margin-bottom: 15px;
+    letter-spacing: 5px;
+}
+
+.game-info {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    font-size: 1.2em;
+}
+
+.info-item {
+    display: flex;
+    gap: 10px;
+}
+
+.label {
+    color: #00ffff;
+}
+
+#gameCanvas {
+    border: 2px solid #00ff00;
+    background: #000000;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.5);
+}
+
+.game-controls {
+    margin-top: 20px;
+    color: #ffff00;
+    font-size: 0.9em;
+}
+
+.game-message {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.95);
+    padding: 40px;
+    border-radius: 15px;
+    border: 3px solid #00ff00;
+    box-shadow: 0 0 30px rgba(0, 255, 0, 0.7);
+    z-index: 100;
+}
+
+.game-message h2 {
+    font-size: 3em;
+    margin-bottom: 20px;
+    color: #ff0000;
+    text-shadow: 0 0 15px #ff0000;
+}
+
+.game-message.hidden {
+    display: none;
+}
+
+#gameWon h2 {
+    color: #00ff00;
+    text-shadow: 0 0 15px #00ff00;
+}
+
+#pauseMessage h2 {
+    color: #ffff00;
+    text-shadow: 0 0 15px #ffff00;
+}
+
+.game-message p {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.game-message button {
+    font-family: 'Courier New', monospace;
+    font-size: 1.2em;
+    padding: 15px 30px;
+    background: #00ff00;
+    color: #000000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: bold;
+}
+
+.game-message button:hover {
+    background: #00ffff;
+    transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.8);
+}
+
+.game-message button:active {
+    transform: scale(0.95);
+}
